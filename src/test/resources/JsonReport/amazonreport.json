@@ -1,0 +1,195 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2025-12-29T07:20:42.183Z",
+        "before": [
+          {
+            "result": {
+              "duration": 25454900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.method1()"
+            }
+          },
+          {
+            "result": {
+              "duration": 1103700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.method2()"
+            }
+          }
+        ],
+        "line": 3,
+        "name": "User will check the login function for FaceBook Application",
+        "description": "",
+        "id": "to-check-the-appication-and-functions;user-will-check-the-login-function-for-facebook-application",
+        "after": [
+          {
+            "result": {
+              "duration": 312300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.method3(Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 2113406500,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User launch the the Browser",
+            "match": {
+              "location": "StepDenifition.user_launch_the_the_Browser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 1104072500,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User enter the valid url for face",
+            "match": {
+              "location": "StepDenifition.user_enter_the_valid_url_for_face()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 949663200,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "User enter the vaild username and vaild password",
+            "match": {
+              "location": "StepDenifition.user_enter_the_vaild_username_and_vaild_password()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 441120200,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "User click the login button",
+            "match": {
+              "location": "StepDenifition.user_click_the_login_button()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-29T07:20:46.874Z",
+        "before": [
+          {
+            "result": {
+              "duration": 156100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.method1()"
+            }
+          },
+          {
+            "result": {
+              "duration": 121900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.method2()"
+            }
+          }
+        ],
+        "line": 11,
+        "name": "User will check the login function for amazon Application",
+        "description": "",
+        "id": "to-check-the-appication-and-functions;user-will-check-the-login-function-for-amazon-application",
+        "after": [
+          {
+            "result": {
+              "error_message": "java.lang.NullPointerException: Cannot invoke \"org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)\" because \"t\" is null\r\n\tat org.def.Hooks.method3(Hooks.java:34)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r\n\tat cucumber.runtime.Utils$1.call(Utils.java:26)\r\n\tat cucumber.runtime.Timeout.timeout(Timeout.java:16)\r\n\tat cucumber.runtime.Utils.invoke(Utils.java:20)\r\n\tat cucumber.runtime.java.JavaHookDefinition.execute(JavaHookDefinition.java:65)\r\n\tat cucumber.runner.HookDefinitionMatch.runStep(HookDefinitionMatch.java:16)\r\n\tat cucumber.runner.TestStep.executeStep(TestStep.java:65)\r\n\tat cucumber.runner.TestStep.run(TestStep.java:50)\r\n\tat cucumber.runner.TestCase.run(TestCase.java:50)\r\n\tat cucumber.runner.Runner.runPickle(Runner.java:50)\r\n\tat io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:146)\r\n\tat io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:68)\r\n\tat io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:23)\r\n\tat org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)\r\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)\r\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)\r\n\tat org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)\r\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)\r\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\r\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:413)\r\n\tat io.cucumber.junit.Cucumber.runChild(Cucumber.java:144)\r\n\tat io.cucumber.junit.Cucumber.runChild(Cucumber.java:65)\r\n\tat org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)\r\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)\r\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)\r\n\tat org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)\r\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)\r\n\tat io.cucumber.junit.Cucumber$RunCucumber.evaluate(Cucumber.java:174)\r\n\tat org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)\r\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\r\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:413)\r\n\tat org.eclipse.jdt.internal.junit4.runner.JUnit4TestReference.run(JUnit4TestReference.java:93)\r\n\tat org.eclipse.jdt.internal.junit.runner.TestExecution.run(TestExecution.java:40)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:530)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:758)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.run(RemoteTestRunner.java:453)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.main(RemoteTestRunner.java:211)\r\n",
+              "duration": 3219800,
+              "status": "failed"
+            },
+            "match": {
+              "location": "Hooks.method3(Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 1196390300,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "User will launch the Chrome Brower",
+            "match": {
+              "location": "StepDefinition2.userWillLaunchTheChromeBrower()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 680560500,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "User enter the amazon url",
+            "match": {
+              "location": "StepDefinition2.userEnterTheAmazonUrl()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 5517854500,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "In search box user will search iphone",
+            "match": {
+              "location": "StepDefinition2.inSearchBoxUserWillSearchIphone()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.WebDriverException: unknown error: Call WaitForPendingNavigations only on the parent WebView\n  (Session info: chrome\u003d143.0.7499.170)\nBuild info: version: \u00274.38.0\u0027, revision: \u00276b412e825c*\u0027\nSystem info: os.name: \u0027Windows 10\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002721.0.8\u0027\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCommand: [f140c5e3874b22cbb93a1216d2b007f7, clickElement {id\u003df.F523F456EAE3A0B937E586DE2A0C02F3.d.4219CD6DF267BBE7E0F3D08EDA2332A9.e.9}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\\Users\\edi7n\\AppData\\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51456}, goog:processID: 11564, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51456/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nElement: [[ChromeDriver: chrome on windows (f140c5e3874b22cbb93a1216d2b007f7)] -\u003e id: submit.add-to-cart]\nSession ID: f140c5e3874b22cbb93a1216d2b007f7\r\n\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\r\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\r\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\r\n\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)\r\n\tat org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)\r\n\tat org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)\r\n\tat org.def.StepDefinition2.userShouldGiveAddCartTheProduct(StepDefinition2.java:49)\r\n\tat ✽.User should give add cart the product(file:src/test/resources/Feature/Gherkin.feature:16)\r\n",
+              "duration": 8471085000,
+              "status": "failed"
+            },
+            "line": 16,
+            "name": "User should give add cart the product",
+            "match": {
+              "location": "StepDefinition2.userShouldGiveAddCartTheProduct()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "To check the Appication and functions",
+    "description": "",
+    "id": "to-check-the-appication-and-functions",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/Feature/Gherkin.feature",
+    "tags": []
+  }
+]
